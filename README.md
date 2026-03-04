@@ -1,7 +1,5 @@
 # kubernetes-infrastructure-lab
 
-# Kubernetes Infrastructure Lab
-
 Personal infrastructure experiments with:
 
 - Kubernetes clusters
